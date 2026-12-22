@@ -582,7 +582,6 @@ html:not(.js) .scroll-progress { display: none; }
 }
 .edu-school { font-size: clamp(1.6rem, 2.6vw, 2.1rem); letter-spacing: -0.035em; }
 .edu-degree { margin-top: 0.75rem; color: var(--on-night); }
-.edu-minor { color: var(--on-night-muted); }
 .edu-meta {
   display: flex;
   flex-wrap: wrap;
